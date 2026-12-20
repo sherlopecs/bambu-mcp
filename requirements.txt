@@ -1,0 +1,7 @@
+numpy==2.5.4
+matplotlib==3.11.2
+manifold3d==3.5.5
+scipy==1.18.1
+pillow==13.0.0
+av==19.1.0
+gradio_client==2.7.2
