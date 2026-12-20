@@ -5,6 +5,10 @@ Bambu Lab printers**: build and slice projects without opening Studio, check a j
 loaded in the AMS, read the printer status (LAN or cloud), fix and cut meshes, generate models with AI, and drive
 the Studio window when you ask it to.
 
+![Demo: preflight catches a filament on the wrong nozzle, then printer status](docs/demo.gif)
+
+*Real results on a Bambu Lab H2D with two AMS: the job wanted orange PLA on the left nozzle, where only white PLA is loaded.*
+
 Built and tested on **Windows 11, Bambu Studio 02.09.02, Bambu Lab H2D** (two nozzles, two AMS).
 
 | Tools | Other Bambu printers (X1, P1, A1, H2S...) |
