@@ -11,7 +11,7 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/sherlopecs/bambu-mcp/releases/download/v2.0.1/bambu-mcp.mcpb",
+      "identifier": "https://github.com/sherlopecs/bambu-mcp/releases/download/v2.0.1/bambu-mcp-2.0.1.mcpb",
       "fileSha256": "1a7390f6cd426344dc0a8d105f59829a1df646d39c87901909a21d32f447cb09",
       "transport": {
         "type": "stdio"
