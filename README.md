@@ -65,6 +65,13 @@ The Studio window tools are Windows-only.
 - The camera needs "LAN only liveview" enabled on the printer (Bambu Handy keeps its own video).
 - `model_generate` uses public ZeroGPU Spaces: the free daily quota is small; a free Hugging Face Read token raises it.
 
+## Try it on Glama
+
+[![bambu-mcp MCP server](https://glama.ai/mcp/servers/sherlopecs/bambu-mcp/badges/card.svg)](https://glama.ai/mcp/servers/sherlopecs/bambu-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/sherlopecs/bambu-mcp) you can browse the tools, check the quality
+score and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Install
 
 1. Python 3.12 (python.org, with the `py` launcher) and Bambu Studio 02.09.
