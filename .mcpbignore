@@ -1,0 +1,12 @@
+.git/
+docs/
+__pycache__/
+*.pyc
+test_client.py
+build_catalog.py
+start.cmd
+requirements.txt
+*.mcpb
+server.json
+.gitignore
+.mcpbignore

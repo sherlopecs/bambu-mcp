@@ -1,0 +1,22 @@
+[project]
+name = "bambu-mcp"
+version = "2.0.1"
+description = "MCP server for Bambu Studio and Bambu Lab printers: headless slicing, AMS preflight, printer status, guarded commands, meshes, AI models"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.5.4",
+    "matplotlib==3.11.2",
+    "manifold3d==3.5.5",
+    "scipy==1.18.1",
+    "pillow==13.0.0",
+    "av==19.1.0",
+    "gradio_client==2.7.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/sherlopecs/bambu-mcp"
+
+[tool.uv]
+package = false

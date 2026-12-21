@@ -1,0 +1,38 @@
+{
+  "manifest_version": "0.4",
+  "name": "bambu-mcp",
+  "display_name": "Bambu Studio & Bambu Lab printers",
+  "version": "2.0.1",
+  "description": "Slice Bambu Studio projects headless, check a job against the filament loaded in the AMS, read printer status (LAN or cloud), guarded printer commands, mesh tools and AI models.",
+  "long_description": "72 tools for Bambu Studio 02.09 and Bambu Lab printers, tested on an H2D with two nozzles and two AMS. Windows: needs Bambu Studio installed. Printer credentials go in %LOCALAPPDATA%\\bambu_mcp\\config\\printer.json (or ask the assistant to run printer_add). Every printer command needs confirm=true. See the README for limits: recent firmware accepts only signed print commands.",
+  "author": {
+    "name": "Davide Pecchio",
+    "url": "https://github.com/sherlopecs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sherlopecs/bambu-mcp"
+  },
+  "homepage": "https://github.com/sherlopecs/bambu-mcp",
+  "documentation": "https://github.com/sherlopecs/bambu-mcp#readme",
+  "server": {
+    "type": "uv",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "server.py"]
+    }
+  },
+  "compatibility": {
+    "platforms": ["win32"],
+    "runtimes": {
+      "python": ">=3.12 <3.13"
+    }
+  },
+  "keywords": ["bambu-lab", "bambu-studio", "3d-printing", "h2d", "slicer", "ams"],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://bambulab.com/en/policies/privacy",
+    "https://huggingface.co/privacy"
+  ]
+}

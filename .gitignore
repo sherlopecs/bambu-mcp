@@ -6,3 +6,4 @@ data/backups/
 *.gcode
 *.gcode.3mf
 .venv/
+*.mcpb

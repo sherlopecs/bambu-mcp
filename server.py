@@ -10,7 +10,7 @@ sys.path.insert(0, HERE)
 from bambu import (env, catalog, presets, projects, slicer, gcode, mesh, gui, printer, printer_files,   # noqa: E402
                    hms, control, preflight, camera, meshtools, compare, printlog, watch, cloud, generate)
 
-SERVER_NAME, SERVER_VERSION = "bambu", "2.0.0"
+SERVER_NAME, SERVER_VERSION = "bambu", "2.0.1"
 INSTRUCTIONS = """Bambu Lab assistant tools (H2D, Studio 02.09). Rules learned the hard way - follow them:
 - Build/modify projects ONLY with project_build / project_set (full project settings + correct
   different_settings_to_system); check with project_inspect: verdict must be OK and settings_studio_will_reset empty.

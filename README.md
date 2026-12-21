@@ -74,6 +74,13 @@ score and test the server online with the [MCP Inspector](https://glama.ai/mcp/i
 
 ## Install
 
+**One-file install (Claude Desktop and other MCPB clients):** download  from the
+[latest release](https://github.com/sherlopecs/bambu-mcp/releases/latest) and open it; the client installs Python
+and the dependencies with uv. Bambu Studio must be installed. Also listed in the official
+[MCP Registry](https://registry.modelcontextprotocol.io) as .
+
+**Manual install (Claude Code or any MCP client):**
+
 1. Python 3.12 (python.org, with the `py` launcher) and Bambu Studio 02.09.
 2. `start.cmd setup` - creates a venv in `%USERPROFILE%\.venvs\bambu-lab` and installs `requirements.txt`.
 3. Add the server to your MCP client, e.g. Claude Code `.mcp.json` in your project folder:
