@@ -74,10 +74,10 @@ score and test the server online with the [MCP Inspector](https://glama.ai/mcp/i
 
 ## Install
 
-**One-file install (Claude Desktop and other MCPB clients):** download  from the
+**One-file install (Claude Desktop and other MCPB clients):** download `bambu-mcp.mcpb` from the
 [latest release](https://github.com/sherlopecs/bambu-mcp/releases/latest) and open it; the client installs Python
 and the dependencies with uv. Bambu Studio must be installed. Also listed in the official
-[MCP Registry](https://registry.modelcontextprotocol.io) as .
+[MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.sherlopecs/bambu-mcp`.
 
 **Manual install (Claude Code or any MCP client):**
 
